@@ -22,8 +22,8 @@ android_opt_in_url: ""
 Snowmigos
 {: .panel__title}
 
-Thanks for testing. It shows you which run or lift everyone in your group is on, so pick the
-phone you ski with — that is the one we need the app on.
+Thanks for helping test. Snowmigos shows you which run or lift everyone in your group is on,
+so put it on the phone you ski with.
 {: .panel__lede}
 
 <div class="beta" markdown="1">
@@ -37,11 +37,11 @@ Install **TestFlight** from the App Store first, then open the invite:
 
 <a class="btn btn--primary btn--large" href="{{ page.testflight_url }}">Get the beta on TestFlight</a>
 
-You will need an Apple Account, which you already have if you use the App Store. Nothing is
-added to any account of ours, and you can leave at any time from inside TestFlight.
+You need an Apple Account. You have one if you use the App Store. We don't add you to
+anything of ours, and you can drop out from inside TestFlight whenever you like.
 {: .beta__note}
 {% else %}
-Not open yet — the TestFlight link lands here as soon as Apple has looked at the first build.
+Not open yet. The TestFlight link goes up here once Apple has looked at the first build.
 {: .beta__note}
 {% endif %}
 
@@ -52,18 +52,18 @@ Not open yet — the TestFlight link lands here as soon as Apple has looked at t
 ### Android
 
 {% if page.android_group_url != "" %}
-Two steps, and both need the **same Google account your phone uses for the Play Store**.
+Two steps. Both need the **same Google account your phone uses for the Play Store**.
 
-1. [Join the testers group]({{ page.android_group_url }}) — this is what lets Google give you
+1. [Join the testers group]({{ page.android_group_url }}). This is what lets Google hand you
    the app.
 2. [Open the beta on Google Play]({{ page.android_opt_in_url }}) and tap **Become a tester**,
    then install.
 
-If Play says the app is not available, you are almost certainly signed in with a different
-account from the one that joined the group.
+If Play says the app isn't available, you're signed in with a different account from the one
+that joined the group.
 {: .beta__note}
 {% else %}
-Not open yet — the Google Play links land here shortly.
+Not open yet. The Google Play links go up here shortly.
 {: .beta__note}
 {% endif %}
 
@@ -71,9 +71,9 @@ Not open yet — the Google Play links land here shortly.
 
 </div>
 
-Found something odd, or the battery vanished? Tell us what you were doing at the time:
-[support@kuamka.com](mailto:support@kuamka.com). Rough notes are genuinely useful — "lift
-said skiing for a couple of minutes near the top of Signal" is plenty.
+Something looked wrong, or your battery disappeared? Tell us what you were doing at the time:
+[support@kuamka.com](mailto:support@kuamka.com). Rough notes are fine. "Said I was skiing for a
+couple of minutes near the top of Signal" tells us plenty.
 {: .beta__ask}
 
 <img src="/assets/images/beta-qr.svg" alt="QR code for snowmigos.com/beta" class="beta__qr" width="160" height="160">
