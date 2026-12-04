@@ -8,7 +8,7 @@ toc_sticky: true
 author_profile: false
 ---
 
-_Last updated: 21 November 2026_
+_Last updated: 4 December 2026_
 
 This policy explains what personal data the Snowmigos mobile app collects, why we
 collect it, who we share it with and the choices you have. Snowmigos helps a group of
@@ -21,7 +21,7 @@ England and Wales under company number 07961814, with its registered office
 at 7 Brownlow St, Leamington Spa, CV32 5XH.
 
 For anything in this policy, or to exercise any of your rights, contact us at
-[privacy@kuamka.com](mailto:privacy@kuamka.com).
+[support@kuamka.com](mailto:support@kuamka.com).
 
 For the purposes of UK data protection law, Kuamka Ltd is the data controller for the
 personal data described here.
@@ -237,7 +237,7 @@ profile, preferences and session), but does not by itself delete anything from o
 backend — use the in-app button first if you still have the app installed.
 
 If you no longer have the app installed, email
-[privacy@kuamka.com](mailto:privacy@kuamka.com) and we will erase your backend data,
+[support@kuamka.com](mailto:support@kuamka.com) and we will erase your backend data,
 subject to any legal obligations to retain it.
 
 ## Your rights
@@ -245,7 +245,7 @@ subject to any legal obligations to retain it.
 Under UK data protection law you have the right to access, correct, delete or restrict
 our use of your personal data, to object to processing, to data portability, and to
 withdraw consent at any time. To exercise any of these, contact
-[privacy@kuamka.com](mailto:privacy@kuamka.com).
+[support@kuamka.com](mailto:support@kuamka.com).
 
 You also have the right to complain to the Information Commissioner's Office (ICO), the
 UK's data protection regulator, at [ico.org.uk](https://ico.org.uk).
@@ -254,7 +254,7 @@ UK's data protection regulator, at [ico.org.uk](https://ico.org.uk).
 
 Snowmigos is not intended for children under 13, and we do not knowingly collect
 personal data from anyone under 13. If you believe a child has provided us with personal
-data, contact [privacy@kuamka.com](mailto:privacy@kuamka.com) and we will delete it.
+data, contact [support@kuamka.com](mailto:support@kuamka.com) and we will delete it.
 
 ## How we protect your data
 
@@ -288,4 +288,4 @@ top of this page. Significant changes will be highlighted in the app.
 
 Kuamka Ltd
 7 Brownlow St, Leamington Spa, CV32 5XH
-[privacy@kuamka.com](mailto:privacy@kuamka.com)
+[support@kuamka.com](mailto:support@kuamka.com)
