@@ -22,28 +22,25 @@ not move back into `.well-known/`: `include: .well-known` makes Jekyll process
 everything in there, so a note placed beside the association files is published
 as a page and listed in `sitemap.xml`.
 
-## assetlinks.json is empty on purpose
+## assetlinks.json
 
-`assetlinks.json` is an empty list, so **Android App Links do not verify yet** and
-invite links open in the browser on Android. Filling it in needs the Play App
-Signing SHA-256 of the new `com.kuamka.snowmigos` app, which does not exist until
-the Play listing does — a Phase 1 item in
-<https://github.com/kuamka/piste-pals/issues/264>.
+Filled in, and Android App Links verify. It carries three SHA-256 fingerprints for
+`com.kuamka.snowmigos` — the EAS upload key, the Play App Signing key, and the debug key —
+because a link has to open the app whichever of those signed the build the tester has.
 
-An empty list is deliberate rather than a placeholder fingerprint: a wrong
-fingerprint makes Google's statement-list tester report a *valid* statement, which
-is the kind of output someone ticks a box on. Empty reports nothing, which is the
-truth. When the real fingerprint arrives, the file becomes:
-
-```json
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.kuamka.snowmigos",
-      "sha256_cert_fingerprints": ["<Play App Signing SHA-256>"]
-    }
-  }
-]
+```bash
+curl -sS https://snowmigos.com/.well-known/assetlinks.json
 ```
+
+It was deliberately left as an empty list until the real Play App Signing fingerprint
+existed, rather than carrying a placeholder: a *wrong* fingerprint makes Google's
+statement-list tester report a **valid** statement, which is the kind of output someone ticks
+a box on. An empty list reported nothing, which was the truth at the time. Keep that habit if
+the file ever has to be emptied again.
+
+When a new signing key is added — a second upload key, a new debug machine — add its
+fingerprint to the same array and re-check Google's statement-list tester. Removing one
+breaks app links for anyone still on a build it signed, so prefer adding.
+
+The identifiers come from kuamka/snowmigos issue #264 (the rename), where the Play and Apple
+IDs are recorded: <https://github.com/kuamka/snowmigos/issues/264>
