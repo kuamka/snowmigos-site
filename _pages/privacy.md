@@ -29,7 +29,8 @@ personal data described here.
 ## What this policy covers
 
 This policy covers the Snowmigos app on iOS and Android, and the backend services that
-support it. It does not cover any third-party service you reach from the app, or the
+support it. The [terms of service](/terms/) cover the rest of the agreement between us —
+what the app is, what it is not, and what we are and are not responsible for. It does not cover any third-party service you reach from the app, or the
 wider kuamka.com website.
 
 It also covers this website, snowmigos.com, which is a handful of static pages. The
