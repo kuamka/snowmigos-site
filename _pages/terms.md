@@ -151,10 +151,16 @@ uninstall the app. We may end your access if you break these terms.
 
 ## Which law applies
 
-These terms are governed by the law of England and Wales. If you are a consumer, you may bring
-proceedings in the courts of the UK country you live in, and you keep the protection of the
-mandatory consumer law of the country you live in. If you are a business user, the courts of
-England and Wales have exclusive jurisdiction.
+These terms are governed by the law of England and Wales — the law of the part of the United
+Kingdom where Kuamka Ltd is registered. (The UK has three legal systems rather than one, which
+is why the clause names England and Wales instead of "UK law".)
+
+If you are a consumer, you keep the protection of the mandatory consumer law of the country
+you live in, and you may bring proceedings in the courts of the UK nation you live in —
+Scotland or Northern Ireland as much as England and Wales. If you are a business user, the
+courts of England and Wales have exclusive jurisdiction.
+
+Nothing here sends a dispute anywhere outside the UK.
 
 ## Contact us
 
