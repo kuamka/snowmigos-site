@@ -10,7 +10,7 @@ sitemap: false
 #   testflight_url    — the TestFlight public link for the external testers group
 #   android_group_url — the Google Group people join to be let into the closed test
 #   android_opt_in_url — the Play opt-in link shown once they are in the group
-testflight_url: ""
+testflight_url: "https://testflight.apple.com/join/bjSGwGvj"
 android_group_url: ""
 android_opt_in_url: ""
 ---
